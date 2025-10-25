@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Arianna Store — Tienda de Ropa</title>
+
+  <!-- Google Fonts -->
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <img src="logo.svg" alt="Arianna Store logo" class="logo-img">
+        <span class="brand-text">Arianna Store</span>
+      </a>
+
+      <nav class="menu" id="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#coleccion">Colección</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+        <button class="cta" id="btn-shop">Comprar</button>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-left">
+        <h1>Estilo contemporáneo para cada día</h1>
+        <p>En Arianna Store encontrarás ropa moderna, cómoda y con el toque perfecto para destacar tu estilo.</p>
+        <div class="hero-actions">
+          <a href="#coleccion" class="btn btn-primary">Ver colección</a>
+          <a href="#nosotros" class="btn btn-ghost">Sobre nosotros</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-image">
+          <img src="logo.jpg" alt="logo.jpg">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLECCIÓN -->
+  <section id="coleccion" class="section">
+    <div class="container">
+      <h2 class="section-title">Colección destacada</h2>
+      <p class="section-sub">Descubre nuestras prendas más populares.</p>
+
+      <div class="products-grid" id="products-grid">
+        <article class="product-card" data-name="Camiseta Básica" data-price="29.99" data-desc="Algodón 100%, corte regular">
+          <div class="product-media">
+            <img src="imagen.JPG" alt="Camiseta básica">
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Camiseta Básica</h3>
+            <p class="product-price">$29.99</p>
+            <p class="product-excerpt">Color neutro, ideal para looks diarios.</p>
+            <div class="product-actions">
+              <button class="btn btn-outline view-btn">Ver</button>
+              <button class="btn btn-primary add-btn">Agregar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Pantalón Urbano" data-price="49.99" data-desc="Mezcla de tela elástica">
+          <div class="product-media"><img src="pantalon.jpg" alt="Pantalón urbano"></div>
+          <div class="product-body">
+            <h3 class="product-title">Pantalón Urbano</h3>
+            <p class="product-price">$49.99</p>
+            <p class="product-excerpt">Corte moderno y cómodo.</p>
+            <div class="product-actions">
+              <button class="btn btn-outline view-btn">Ver</button>
+              <button class="btn btn-primary add-btn">Agregar</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section id="nosotros" class="section light">
+    <div class="container about-grid">
+      <div class="about-text">
+        <h2>Sobre Arianna Store</h2>
+        <p>En Arianna Store diseñamos con pasión por la moda. Cada prenda está pensada para realzar tu personalidad y ofrecerte comodidad con estilo.</p>
+        <ul class="bullets">
+          <li>Diseños únicos</li>
+          <li>Envíos a todo el país</li>
+          <li>Atención personalizada</li>
+        </ul>
+      </div>
+      <div class="about-image">
+        <img src="images/about.jpg" alt="Equipo de diseño Arianna Store">
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section">
+    <div class="container contact-card">
+      <div>
+        <h2>Contáctanos</h2>
+        <p>¿Tienes dudas o pedidos especiales? Escríbenos.</p>
+        <p><strong>Email:</strong> msalemenunez@gmail.com</p>
+        <p><strong>Teléfono:</strong> +57 3225067472</p>
+      </div>
+
+      
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Arianna Store. Todos los derechos reservados.</div>
+      <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="product-modal" class="modal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modal-close">✕</button>
+      <div class="modal-content">
+        <img id="modal-img" src="" alt="">
+        <div class="modal-info">
+          <h3 id="modal-title"></h3>
+          <p id="modal-desc"></p>
+          <p class="modal-price" id="modal-price"></p>
+          <div class="modal-actions">
+            <button class="btn btn-primary" id="modal-add">Agregar al carrito</button>
+            <button class="btn btn-outline" id="modal-close-2">Cerrar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
